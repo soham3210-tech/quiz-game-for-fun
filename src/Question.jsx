@@ -9,14 +9,13 @@ const Question = ({ Question, answerclick }) => {
       <ul className='options'>
 
 
-        {Question.answerOptions.map((option) => {
-          return (
-            <li key={option.text}>
-              <button onClick={() => answerclick(option.isCorrect)} > {option.text}</button>
-
-            </li>)
-        })
-        }
+        {Question.answerOptions.map((option) => (
+          <li key={option.text}>
+            <button onClick={() => answerclick(option.isCorrect)}>
+              {option.text}
+            </button>
+          </li>
+        ))}
       </ul>
 
 

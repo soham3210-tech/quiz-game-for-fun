@@ -15,7 +15,9 @@ function App() {
     setuserAnswers([...userAnswers, isCorrect])
 
   }
-
+  const retry = () => {
+    setcurrentQuestion(0);
+  }
 
 
 
@@ -33,11 +35,12 @@ function App() {
 
       {
         currentQuestion === data.length &&
-        (<Result 
-        
-        
-        
-        
+        (<Result
+
+          userAnswers={userAnswers}
+          retry={retry}
+          data={data}
+
         />)
 
       }

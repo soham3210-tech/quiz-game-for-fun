@@ -44,3 +44,28 @@ button:hover {
   background-color: green;
   color: white;
 }
+
+
+.results {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  /* controls spacing between all children */
+  min-height: 50vh;
+  /* vertically center the whole block */
+  text-align: center;
+}
+
+.results h3 {
+  margin: 5px;
+}
+
+.incorrectcolor[data-correct=false] {
+  color: red;
+}
+
+.incorrectcolor[data-correct=true] {
+  color: rgb(43, 213, 43);
+}
